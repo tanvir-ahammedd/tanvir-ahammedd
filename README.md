@@ -74,4 +74,3 @@ Currently researching **Bangla Code Generation** and **ML Fairness in Credit Sco
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
----
